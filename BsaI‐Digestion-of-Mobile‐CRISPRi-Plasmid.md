@@ -69,3 +69,42 @@ This protocol outlines the steps for the digestion of Mobile-CRISPRi plasmid DNA
 - **K. pneumoniae**: Forward Primer 1156, Reverse Primer 1157
 
 _This guide provides a detailed methodology for the BsaI digestion of Mobile-CRISPRi plasmids, including subsequent steps for purification and PCR amplification of insert fragments._
+
+## PCR Program
+- Initial Denaturation: 98°C for 30s
+- Denaturation: 98°C for 15s
+- Annealing: 56°C for 15s
+- Extension: 72°C for 15s
+- Repeat the last three steps for 15 cycles
+- Final Extension: 72°C for 10min
+- Hold: 10°C indefinitely
+
+## PCR Product Purification
+Use a DNA spin purification kit to purify the PCR product. Load the column multiple times if needed and elute in 20 µL.
+
+## PCR Product Quantification
+Quantify the PCR product using a spectrophotometer or fluorometer.
+
+## Target Organism PCR Concentrations
+- E. coli: 25 ng/µL in 20 µL = 500 ng
+- E. cloacae: 25 ng/µL in 20 µL = 500 ng
+- K. pneumoniae: 31 ng/µL in 20 µL = 620 ng
+
+## Gel Electrophoresis
+Run approximately 50 ng of PCR product on a 2-4% agarose gel. Confirm a single 78 bp band.
+
+## Digest PCR Product with BsaI
+Prepare the following reaction mix for the PCR product digestion with BsaI:
+
+| Component               | E. coli | E. cloacae | K. pneumoniae |
+|-------------------------|---------|-------------|---------------|
+| 10X CutSmart buffer     | 10 µL   | 10 µL       | 10 µL         |
+| PCR product (~300 ng)   | 12 µL   | 12 µL       | 10 µL         |
+| BsaI-HFv2               | 1 µL    | 1 µL        | 1 µL          |
+| dH2O                    | 77 µL   | 77 µL       | 79 µL         |
+| **Total Volume**        | 100 µL  | 100 µL      | 100 µL        |
+
+Adjust DNA and water volumes based on DNA concentration. Scale reaction so DNA does not exceed 25% of total volume.
+
+## Digestion Incubation
+Mix thoroughly and incubate at 37°C for 2 hours. Do not heat inactivate.
