@@ -85,7 +85,7 @@ Use a DNA spin purification kit to purify the PCR product. Load the column multi
 ## PCR Product Quantification
 Quantify the PCR product using a spectrophotometer or fluorometer.
 
-## Target Organism PCR Concentrations
+### Target Organism PCR Concentrations
 - E. coli: 25 ng/µL in 20 µL = 500 ng
 - E. cloacae: 25 ng/µL in 20 µL = 500 ng
 - K. pneumoniae: 31 ng/µL in 20 µL = 620 ng
