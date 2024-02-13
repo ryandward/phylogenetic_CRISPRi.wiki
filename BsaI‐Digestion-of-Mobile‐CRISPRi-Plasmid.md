@@ -71,13 +71,14 @@ This protocol outlines the steps for the digestion of Mobile-CRISPRi plasmid DNA
 _This guide provides a detailed methodology for the BsaI digestion of Mobile-CRISPRi plasmids, including subsequent steps for purification and PCR amplification of insert fragments._
 
 ## PCR Program
-- Initial Denaturation: 98°C for 30s
-- Denaturation: 98°C for 15s
-- Annealing: 56°C for 15s
-- Extension: 72°C for 15s
-- Repeat the last three steps for 15 cycles
-- Final Extension: 72°C for 10min
-- Hold: 10°C indefinitely
+- **Initial Denaturation**: 98°C for 30 seconds
+- **15 Cycles**:
+  - **Denaturation**: 98°C for 15 seconds
+  - **Annealing**: 56°C for 15 seconds
+  - **Extension**: 72°C for 15 seconds
+- **Final Extension**: 72°C for 10 minutes
+- **Hold**: 10°C (indefinitely)
+
 
 ## PCR Product Purification
 Use a DNA spin purification kit to purify the PCR product. Load the column multiple times if needed and elute in 20 µL.
