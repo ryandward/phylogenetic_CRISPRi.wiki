@@ -8,7 +8,7 @@ This protocol outlines the steps for the digestion of Mobile-CRISPRi plasmid DNA
 - **sJMP5136 (Promoter B)**: 24 µg, doubled for _E. coli_ and _E. cloacae_.
 
 
-# BsaI Digest 5135(B)
+### BsaI Digest 5135(B)
 
 | #Reactions | Reagent | Proportion (Actual) | Proportion (Target) | One Reaction Volume | Master Mix Volume | Properties Mass | Properties Conc. | Properties Activity |
 |------------|---------|---------------------|---------------------|---------------------|-------------------|-----------------|------------------|---------------------|
@@ -19,7 +19,7 @@ This protocol outlines the steps for the digestion of Mobile-CRISPRi plasmid DNA
 |            | **Total (No Plasmid)** | - | - | 72 µL | 288 µL | - | - | - |
 |            | **Total** | - | - | 96 µL | 384 µL | - | - | - |
 
-# BsaI Digest 5136(I)
+### BsaI Digest 5136(I)
 
 | #Reactions | Reagent | Proportion (Actual) | Proportion (Target) | One Reaction Volume | Master Mix Volume | Properties Mass | Properties Conc. | Properties Activity |
 |------------|---------|---------------------|---------------------|---------------------|-------------------|-----------------|------------------|---------------------|
